@@ -1,0 +1,19 @@
+# Android / Gradle
+android-companion/.gradle/
+android-companion/build/
+android-companion/app/build/
+android-companion/local.properties
+android-companion/.idea/
+*.iml
+*.jks
+*.keystore
+
+# Zepp OS / Node
+watch-zepp/node_modules/
+watch-zepp/dist/
+watch-zepp/.zeus/
+watch-zepp/assets/bip-6/icon.png
+
+# OS
+.DS_Store
+Thumbs.db
