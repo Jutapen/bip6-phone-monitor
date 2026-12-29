@@ -1,0 +1,13 @@
+{
+  "name": "bip6-phone-monitor",
+  "version": "1.0.0",
+  "description": "Monitor Baterai, WiFi, Sinyal & Kuota HP di Amazfit Bip 6",
+  "scripts": {
+    "dev": "node create-icon.js && zeus dev",
+    "preview": "node create-icon.js && zeus preview",
+    "build": "node create-icon.js && zeus build"
+  },
+  "dependencies": {
+    "@zeppos/zml": "0.0.43"
+  }
+}
